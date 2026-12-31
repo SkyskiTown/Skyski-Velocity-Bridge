@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+*.jar
+*.secret
+*.db
+*.db-*
+logs/
+world/

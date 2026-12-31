@@ -1,0 +1,9 @@
+{
+  "id": "skyski-hzl-compat",
+  "name": "Skyski HyperZoneLogin 26.4 Compatibility",
+  "version": "0.1.0-dev",
+  "main": "town.skyski.hzlcompat.CompatPlugin",
+  "authors": ["SkyskiTown"],
+  "description": "Experimental protocol-778 encryption adapter for the exact verified HyperZoneLogin RC and Velocity build.",
+  "dependencies": [{"id":"hyperzonelogin","optional":true}]
+}

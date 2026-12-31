@@ -30,3 +30,7 @@ HyperZoneLogin RC 的依赖和模块已实际加载。单独的协议 778 公钥
 - [独立加密握手探针](comparison/probe_hzl_encryption.py)
 
 尚未核准任何正式发行版。未修改原 Spigot、原仓库、Google Drive 或生产服务器。
+
+## 2027-01-01 — 选定 A 版，新增 Velocity 兼容组件
+
+[独立 Velocity 组件](velocity-compat/README.md) 已在 Java 25 下编译。在 **两种压缩设置**下，真实 26.4 客户端的 X25519 和 LOGIN 成功（各 4 次），拒绝错误签名、重放和提前 ACK。RC 自带 NanoLimbo 在 CONFIGURATION 拒绝 26.4，因此完整注册、密码验证和正式世界进入仍未验收。详见[研发阶段报告](velocity-compat/TEST-RESULTS.md)。A/B 原基线和许可保持不变；仅新增组件使用 AGPL-3.0。实验中未修改第三方 JAR、旧仓库、Google Drive 或生产配置。
