@@ -1,0 +1,340 @@
+{
+  "velocity-4.4.1-native--1": {
+    "count": 12,
+    "passed": 12,
+    "actual_main_world_join_events": 2,
+    "cases": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS"
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS"
+      },
+      {
+        "case": "real Velocity startup with HZL",
+        "result": "PASS"
+      },
+      {
+        "case": "HyperZoneLogin plugin loaded and HzLimbo listening",
+        "result": "PASS"
+      },
+      {
+        "case": "reject bad X25519 transcript signature",
+        "result": "PASS"
+      },
+      {
+        "case": "reject replayed transcript",
+        "result": "PASS"
+      },
+      {
+        "case": "reject early encryption options",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL register and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL correct password and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS"
+      }
+    ]
+  },
+  "velocity-4.4.1-via-256": {
+    "count": 23,
+    "passed": 23,
+    "actual_main_world_join_events": 6,
+    "cases": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS"
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS"
+      },
+      {
+        "case": "real Velocity startup with HZL",
+        "result": "PASS"
+      },
+      {
+        "case": "loaded ViaVersion-5.13.2.jar",
+        "result": "PASS"
+      },
+      {
+        "case": "loaded ViaBackwards-5.13.2.jar",
+        "result": "PASS"
+      },
+      {
+        "case": "loaded ViaRewind-4.2.1.jar",
+        "result": "PASS"
+      },
+      {
+        "case": "HyperZoneLogin plugin loaded and HzLimbo listening",
+        "result": "PASS"
+      },
+      {
+        "case": "reject bad X25519 transcript signature",
+        "result": "PASS"
+      },
+      {
+        "case": "reject replayed transcript",
+        "result": "PASS"
+      },
+      {
+        "case": "reject early encryption options",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL register and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL correct password and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: registration and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: correct password and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: registration and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: correct password and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS"
+      }
+    ]
+  },
+  "weekly-native-corrected--1": {
+    "count": 12,
+    "passed": 12,
+    "actual_main_world_join_events": 2,
+    "cases": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS"
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS"
+      },
+      {
+        "case": "real Velocity startup with HZL",
+        "result": "PASS"
+      },
+      {
+        "case": "HyperZoneLogin plugin loaded and HzLimbo listening",
+        "result": "PASS"
+      },
+      {
+        "case": "reject bad X25519 transcript signature",
+        "result": "PASS"
+      },
+      {
+        "case": "reject replayed transcript",
+        "result": "PASS"
+      },
+      {
+        "case": "reject early encryption options",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL register and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL correct password and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS"
+      }
+    ]
+  },
+  "weekly-via-retest-256": {
+    "count": 23,
+    "passed": 23,
+    "actual_main_world_join_events": 6,
+    "cases": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS"
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS"
+      },
+      {
+        "case": "real Velocity startup with HZL",
+        "result": "PASS"
+      },
+      {
+        "case": "loaded ViaVersion-5.13.2.jar",
+        "result": "PASS"
+      },
+      {
+        "case": "loaded ViaBackwards-5.13.2.jar",
+        "result": "PASS"
+      },
+      {
+        "case": "loaded ViaRewind-4.2.1.jar",
+        "result": "PASS"
+      },
+      {
+        "case": "HyperZoneLogin plugin loaded and HzLimbo listening",
+        "result": "PASS"
+      },
+      {
+        "case": "reject bad X25519 transcript signature",
+        "result": "PASS"
+      },
+      {
+        "case": "reject replayed transcript",
+        "result": "PASS"
+      },
+      {
+        "case": "reject early encryption options",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL register and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "HZL correct password and actual backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: registration and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 779: correct password and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: unauthenticated wait blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: registration and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: wrong password blocks backend",
+        "result": "PASS"
+      },
+      {
+        "case": "protocol 766: correct password and backend join",
+        "result": "PASS"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS"
+      }
+    ]
+  },
+  "4.4.1_legacy_preauth": [
+    {
+      "protocol": 778,
+      "waiting_area": "reached",
+      "positive_control": true
+    },
+    {
+      "protocol": 47,
+      "waiting_area": "blocked",
+      "client_exception": "EOFError",
+      "upstream_minimum_rejection": true
+    },
+    {
+      "protocol": 5,
+      "waiting_area": "blocked",
+      "client_exception": "EOFError",
+      "upstream_minimum_rejection": true
+    },
+    {
+      "input_hashes_unchanged": true
+    }
+  ],
+  "4.4.2_legacy_preauth": {
+    "protocols": [
+      47,
+      5
+    ],
+    "rejection": "Unsupported client version (1.20.2+ required)",
+    "source": "previous upstream-tests results (actual full environment)"
+  }
+}
