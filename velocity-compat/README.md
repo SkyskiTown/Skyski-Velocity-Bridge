@@ -2,6 +2,8 @@
 
 **Do not deploy.** Velocity-side companion to the original A Spigot component in `versions/A`. It addresses the audited RC's outdated login transport, independently of the original plugin JAR. No password checks, account selection, profile verification or login-state decisions are replaced. Nothing is bundled from HZL or Velocity. The original A/B baselines have not been edited.
 
+> **Historical RC-only experiment.** The official HyperZoneLogin Weekly W52 supports 26.4 and includes HzLimbo. The [new upstream retest](upstream-tests/RESULTS.md) passed actual offline registration/login with only the A backend bridge, without this companion. Keep this historical code for audit; do not install it alongside the Weekly. No formal release is approved.
+
 ## Tested input pins
 
 - Java 25 (Temurin 25.0.5.1+2).

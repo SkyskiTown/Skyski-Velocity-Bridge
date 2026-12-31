@@ -2,6 +2,15 @@
 
 **开发中。两个原始版本均为实验原型，禁止生产部署。** 本仓库只保存经审查的插件源码、合成测试与对照报告；不含 Spigot、Velocity、HyperZoneLogin 的发行 JAR、生产密钥、网盘资料、日志或世界文件。没有 GitHub Actions 工作流，构建仅在独立本地环境进行。
 
+## 2027-01-01 — 最新上游版实测结果（当前推荐研发路径）
+
+官方 HyperZoneLogin Weekly 26.W52.2 已加入 26.4 支持并内置 HzLimbo。实际测试采用原版 Spigot 26.4、Java 25、Velocity 4.4.2、原始 A 桥接插件；**不安装 RC 专用 Velocity 兼容组件，不引入 PicoLimbo**。关闭压缩的原生测试 12/12，通过注册、错误密码阻止、正确密码进入主世界；开启压缩并加入 ViaVersion 5.13.2、ViaBackwards 5.13.2、ViaRewind 4.2.1 的复测 23/23，原生 26.4、26.4.1、1.20.6 均通过实际认证和主世界进入。1.7/1.8 被官方 HzLimbo 的 1.20.2+ 限制阻断；没有降级 Modern Forwarding。ViaRewind 5.0.0 要求 5.13.3 Snapshot，因此仅校验其官方文件、暂未执行。最新兼容正式版优先，无兼容正式版再使用经批准的官方最新预发行版。**Weekly、A 均未核准正式部署，正版及第三方认证未验收。**
+
+- [官方新版本测试与版本选择依据](velocity-compat/upstream-tests/RESULTS.md)
+- [本地复现方式](velocity-compat/upstream-tests/README.md)
+
+以下为之前的历史对照及 RC 兼容组件研发记录，保留以供审计。
+
 ## 对照版本
 
 - `versions/A`：SkyskiModernForwarding；Modern v1，使用原生 Spigot 登录字段与 Bukkit 预登录保护，不启用传统 BungeeCord 转发。
