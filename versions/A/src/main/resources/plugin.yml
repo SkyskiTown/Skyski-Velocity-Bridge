@@ -1,0 +1,6 @@
+name: SkyskiModernForwarding
+version: 0.1.0-dev
+main: org.skyski.forwarding.ModernForwardingPlugin
+api-version: '26.4'
+load: STARTUP
+description: Experimental Velocity modern forwarding adapter for the exact Spigot 26.4 login pipeline.

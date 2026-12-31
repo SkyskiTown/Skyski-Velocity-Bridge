@@ -1,0 +1,4 @@
+# Experimental source. Do not enable on a live server.
+experimental-test-only: false
+# The secret is read from forwarding.secret in this plugin's data folder.
+# Never commit or share the actual secret.

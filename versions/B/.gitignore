@@ -1,0 +1,9 @@
+/build/
+**/forwarding.secret
+**/logs/
+**/world/
+**/world_nether/
+**/world_the_end/
+__pycache__/
+*.class
+*.jar

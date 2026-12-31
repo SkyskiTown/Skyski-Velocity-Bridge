@@ -1,0 +1,14 @@
+**/build/
+**/__pycache__/
+**/*.class
+**/*.jar
+**/*.zip
+**/*.tar.gz
+**/forwarding.secret
+**/*.secret
+**/logs/
+**/world*/
+**/runtime/
+**/runs/
+**/artifacts/
+**/inputs/

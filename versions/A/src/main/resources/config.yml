@@ -1,0 +1,9 @@
+# Use an exact COPY of Velocity's forwarding.secret in this plugin's data directory.
+# Never commit it to Git or upload it with a published package.
+secret-file: forwarding.secret
+# Only physical TCP connections from these literal addresses can request forwarding.
+# The backend must ALSO be private, protected by a firewall or bound to loopback.
+trusted-proxy-addresses:
+  - '127.0.0.1'
+  - '::1'
+login-timeout-seconds: 8

@@ -1,0 +1,6 @@
+build/
+__pycache__/
+*.pyc
+*.jar
+*.log
+forwarding.secret

@@ -1,0 +1,6 @@
+name: SkyskiVelocityModernBridge
+version: 0.1.0-dev
+main: town.skyski.forwarding.BridgePlugin
+description: Experimental Velocity modern forwarding adapter for Spigot 26.4.
+author: SkyskiTown
+load: STARTUP
