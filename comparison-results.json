@@ -1,0 +1,526 @@
+{
+  "A": {
+    "baseline": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "FAIL",
+        "detail": "EOFError: "
+      },
+      {
+        "case": "signed profile UUID/name/properties",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong HMAC",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject tampered",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong transaction",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject declined",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject bad IP",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject name mismatch",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unsupported version",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject nil signed UUID",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject timeout",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unconfigured physical source",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real Velocity startup",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #1",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #2",
+        "result": "FAIL",
+        "detail": "AssertionError: proxy disconnected during LOGIN"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "compressed": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real Velocity startup",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #1",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #2",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "retest": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "signed profile UUID/name/properties",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong HMAC",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject tampered",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong transaction",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject declined",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject bad IP",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject name mismatch",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unsupported version",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject nil signed UUID",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject timeout",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unconfigured physical source",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real Velocity startup",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #1",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #2",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "hzl": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real Velocity startup with HZL",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "HyperZoneLogin plugin loaded",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "HZL unauthenticated wait blocks backend",
+        "result": "BLOCKED",
+        "detail": "AssertionError: unexpected login packet 1; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "HZL register and actual backend join",
+        "result": "BLOCKED",
+        "detail": "AssertionError: unexpected login packet 1; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "HZL wrong password blocks backend",
+        "result": "BLOCKED",
+        "detail": "AssertionError: unexpected login packet 1; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "HZL correct password and actual backend join",
+        "result": "BLOCKED",
+        "detail": "AssertionError: HZL proxy disconnected during LOGIN; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ]
+  },
+  "B": {
+    "baseline": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "signed profile UUID/name/properties",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong HMAC",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject tampered",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong transaction",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject declined",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject bad IP",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject name mismatch",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unsupported version",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject nil signed UUID",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject timeout",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unconfigured physical source",
+        "result": "FAIL",
+        "detail": "AssertionError: untrusted source received packet 4"
+      },
+      {
+        "case": "real Velocity startup",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #1",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #2",
+        "result": "FAIL",
+        "detail": "AssertionError: proxy disconnected during LOGIN"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "compressed": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real Velocity startup",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #1",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #2",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "retest": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "signed profile UUID/name/properties",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong HMAC",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject tampered",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject wrong transaction",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject declined",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject bad IP",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject name mismatch",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unsupported version",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject nil signed UUID",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject timeout",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "reject unconfigured physical source",
+        "result": "FAIL",
+        "detail": "AssertionError: untrusted source received packet 4"
+      },
+      {
+        "case": "real Velocity startup",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #1",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real proxy -> backend PLAY JoinGame #2",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "hzl": [
+      {
+        "case": "real unmodified Spigot startup and plugin armed",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "native status ping",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "real Velocity startup with HZL",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "HyperZoneLogin plugin loaded",
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "case": "HZL unauthenticated wait blocks backend",
+        "result": "BLOCKED",
+        "detail": "AssertionError: unexpected login packet 1; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "HZL register and actual backend join",
+        "result": "BLOCKED",
+        "detail": "AssertionError: unexpected login packet 1; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "HZL wrong password blocks backend",
+        "result": "BLOCKED",
+        "detail": "AssertionError: unexpected login packet 1; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "HZL correct password and actual backend join",
+        "result": "BLOCKED",
+        "detail": "AssertionError: HZL proxy disconnected during LOGIN; authentication command/credential behavior was not evaluated",
+        "attempt_result": "FAIL"
+      },
+      {
+        "case": "all input SHA-256 unchanged",
+        "result": "PASS",
+        "detail": ""
+      }
+    ]
+  },
+  "encryption_control": {
+    "protocol": 778,
+    "native_velocity": "X25519",
+    "velocity_with_hzl": "RSA",
+    "no_backend_or_real_account": true
+  }
+}

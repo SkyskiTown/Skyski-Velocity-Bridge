@@ -18,4 +18,15 @@ python3 versions/B/tools/build.py --java "$JAVA_HOME/bin/java" --server /path/to
 
 原始代码未指定开放许可；公开可见不等同于授予额外许可。实际 Minecraft 启动测试前必须由管理员确认 EULA。测试网络与密钥必须仅限隔离环境，不使用生产凭据。
 
-对照验收正在进行：待发布本次实测结果。
+## 2026-12-31 实测结论
+
+**两版均通过了真实 Spigot 26.4 + Velocity 4.4.2 的基础转发测试，但 HyperZoneLogin RC 的原生 26.4 完整认证尚未通过。不能部署到正式环境。** 关闭与开启压缩两种设置下，每版均完成 2/2 次后端世界进入；两版均拒绝错误签名等无效请求。B 未拒绝不在 A 配置白名单中的回环来源（不代表未授权登录成功），且缺失 api-version。建议以 A 为后续研发基础，参考 B 的边界测试。
+
+HyperZoneLogin RC 的依赖和模块已实际加载。单独的协议 778 公钥探针确认，官方 Velocity 原始登录为 X25519，而 RC 发出 RSA 公钥请求；RC 仍使用传统 RSA 验证路径。当前 RC 仅作测试，完整注册/登录被阻断，不能宣称验证通过。
+
+- [完整对照报告](COMPARISON.md)
+- [结构化测试结果](comparison-results.json)
+- [共同测试程序](comparison/compare.py)
+- [独立加密握手探针](comparison/probe_hzl_encryption.py)
+
+尚未核准任何正式发行版。未修改原 Spigot、原仓库、Google Drive 或生产服务器。
